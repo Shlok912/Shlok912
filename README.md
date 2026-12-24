@@ -2,25 +2,29 @@
 
 First-year B.Tech Computer Science (Core) student at Poornima College of Engineering, Jaipur (2026–2030).
 
-I enjoy building practical web projects, solving programming problems and collaborating at hackathons.
+I'm building my programming fundamentals through C, web development and problem-solving, and applying them to practical projects and hackathons.
 
 ## Featured project: Scheme Saathi
 
 **Team lead · Team Vortex · GENISYS '27, E-Cell MNIT Jaipur**
 
-A Hindi–English welfare-scheme discovery prototype that helps households explore government schemes and prepare document checklists.
+A bilingual Hindi–English welfare-scheme discovery prototype that helps households explore government schemes, understand preliminary screening results and prepare documents.
 
-- 36 scheme directory entries and six preliminary rule-based screening flows.
-- Local document readiness checks, saved plans and scheme comparison.
-- Optional Gemini and LangGraph analysis with source-linked guidance.
+- 50 scheme directory entries with 12 guided, preliminary rule-based eligibility checks.
+- 15 reviewed evidence snapshots covering 12 schemes, with source links and freshness checks.
+- Adaptive follow-up questions, document readiness and priority guidance, saved plans and scheme comparisons.
+- Optional Gemini and LangGraph analysis that proposes household facts for user confirmation.
 - Built with HTML, CSS, JavaScript, Node.js and a Python backend.
 
-**[Try the live demo](https://scheme-saathi-production-3d701e04.up.railway.app/)** · Prototype only; confirm eligibility with official sources.
+**[Try the live demo](https://scheme-saathi-production-3d701e04.up.railway.app/)**
+
+*This is a working prototype, not an official eligibility or application service. Human policy validation and a user pilot are pending; check current requirements with the issuing department.*
 
 ## Technical skills
 
-- **Programming:** C, JavaScript, MySQL, introductory C++
+- **Programming:** C, JavaScript, introductory C++
 - **Web development:** HTML, CSS, Node.js
+- **Databases:** MySQL
 - **Tools:** Git, GitHub, VS Code
 - **Interests:** AI-assisted applications, frontend development, problem solving
 
@@ -30,4 +34,4 @@ A Hindi–English welfare-scheme discovery prototype that helps households explo
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/shlok-patidar-181bba405/) · Open to student collaborations and web development internships.
+[LinkedIn](https://www.linkedin.com/in/shlok-patidar-181bba405/) · Open to student collaborations, hackathons and web development internships.
