@@ -32,6 +32,10 @@ A bilingual Hindi–English welfare-scheme discovery prototype that helps househ
 
 [LeetCode profile](https://leetcode.com/u/q9fAlNOcB0/) — December 2026 snapshot: C (93), MySQL (10), C++ (3).
 
+## Hackathon participation
+
+- **AI Agent Hackathon 2026** — Cosmicraft Labs · Certificate of Participation, Dec 2026 · [Verify certificate](https://unstop.com/certificate-preview/a0ed450d-4bdf-44be-bb30-55c5c1c77654)
+
 ## Connect
 
 [LinkedIn](https://www.linkedin.com/in/shlok-patidar-181bba405/) · Open to student collaborations, hackathons and web development internships.
