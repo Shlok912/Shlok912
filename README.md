@@ -21,7 +21,7 @@ A Rust/Win32 desktop customization project with a floating dock, dynamic island,
 Turns vague client requests into reviewed requirements, source-linked evidence, open questions and an editable project brief. Browser-local workflow, with human approval before scope is confirmed.
 
 - **Stack:** JavaScript, HTML, CSS, Node.js
-- **Status:** HackTheFuture Round 2 prototype, Team Vortex (solo). v0.2.7 passed 88 automated tests and 16 local QA stages.
+- **Status:** HackTheFuture Round 2 prototype, Team Vortex (solo). v0.2.8 passed 93 automated tests and 17 local QA stages, including independent-review regressions.
 - **Explore:** [Live demo](https://shlok912.github.io/BriefReady/) · [Source](https://github.com/Shlok912/BriefReady)
 
 ### Scheme Saathi — Bilingual welfare-scheme navigator
