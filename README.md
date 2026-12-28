@@ -1,41 +1,62 @@
-# Hi, I'm Shlok Patidar 👋
+# Shlok Patidar
 
-First-year B.Tech Computer Science (Core) student at Poornima College of Engineering, Jaipur (2026–2030).
+**Computer Science undergraduate · Building practical software · Jaipur, India**
 
-I'm building my programming fundamentals through C, web development and problem-solving, and applying them to practical projects and hackathons.
+I’m a first-year B.Tech CSE (Core) student at Poornima College of Engineering (2026–2030). I’m developing my programming fundamentals through hands-on projects, problem-solving, hackathons and AI-assisted development. I care about useful products, clear interfaces and reliable software.
 
-## Featured project: Scheme Saathi
+[LinkedIn](https://www.linkedin.com/in/shlok-patidar-181bba405/) · [LeetCode](https://leetcode.com/u/q9fAlNOcB0/) · [Unstop](https://unstop.com/u/shloknrx67798)
 
-**Team lead · Team Vortex · GENISYS '27, E-Cell MNIT Jaipur**
+---
 
-A bilingual Hindi–English welfare-scheme discovery prototype that helps households explore government schemes, understand preliminary screening results and prepare documents.
+## Selected projects
 
-- 50 scheme directory entries with 12 guided, preliminary rule-based eligibility checks.
-- 15 reviewed evidence snapshots covering 12 schemes, with source links and freshness checks.
-- Adaptive follow-up questions, document readiness and priority guidance, saved plans and scheme comparisons.
-- Optional Gemini and LangGraph analysis that proposes household facts for user confirmation.
-- Built with HTML, CSS, JavaScript, Node.js and a Python backend.
+### [WINDMIN](https://github.com/Shlok912/WINDMIN) — Native Windows desktop companion
+A Rust/Win32 desktop customization project with a floating dock, dynamic island, keyboard-first app search and power-aware rendering. Built to coexist with Explorer.
 
-**[Try the live demo](https://scheme-saathi-production-3d701e04.up.railway.app/)**
+- **Stack:** Rust, Win32, tiny-skia, fontdue
+- **Status:** Early open-source preview (MIT). Windows hardware validation remains a priority.
+- **Explore:** [Source and build guide](https://github.com/Shlok912/WINDMIN) · [Contributing](https://github.com/Shlok912/WINDMIN/blob/main/CONTRIBUTING.md)
 
-*This is a working prototype, not an official eligibility or application service. Human policy validation and a user pilot are pending; check current requirements with the issuing department.*
+### [BriefReady](https://github.com/Shlok912/BriefReady) — Evidence-first project brief workbench
+Turns vague client requests into reviewed requirements, source-linked evidence, open questions and an editable project brief. Browser-local workflow, with human approval before scope is confirmed.
 
-## Technical skills
+- **Stack:** JavaScript, HTML, CSS, Node.js
+- **Status:** HackTheFuture Round 2 prototype, Team Vortex (solo). v0.2.7 passed 88 automated tests and 16 local QA stages.
+- **Explore:** [Live demo](https://shlok912.github.io/BriefReady/) · [Source](https://github.com/Shlok912/BriefReady)
 
-- **Programming:** C, JavaScript, introductory C++
-- **Web development:** HTML, CSS, Node.js
-- **Databases:** MySQL
-- **Tools:** Git, GitHub, VS Code
-- **Interests:** AI-assisted applications, frontend development, problem solving
+### Scheme Saathi — Bilingual welfare-scheme navigator
+A Hindi–English prototype helping households explore government schemes and prepare document checklists. Team lead, Team Vortex · GENISYS '27, E-Cell MNIT Jaipur.
 
-## Coding practice
+- **Stack:** HTML, CSS, JavaScript, Python, Node.js, Gemini and LangGraph
+- **Status:** V6 live demo, 50 scheme directory entries, 12 preliminary guided checks and 15 source snapshots.
+- **Explore:** [Live demo](https://scheme-saathi-production-3d701e04.up.railway.app/)
 
-[LeetCode profile](https://leetcode.com/u/q9fAlNOcB0/) — December 2026 snapshot: C (93), MySQL (10), C++ (3).
+*Scheme Saathi is an informational prototype, not an official eligibility or application service. Human policy validation and a user pilot remain pending.*
 
-## Hackathon participation
+### [Harvest](https://github.com/Shlok912/food-waste-java) — Food waste recovery
+A Spring Boot REST API and responsive dashboard prototype for surplus-food listings, safety checks and distribution tracking.
 
-- **AI Agent Hackathon 2026** — Cosmicraft Labs · Certificate of Participation, Dec 2026 · [Verify certificate](https://unstop.com/certificate-preview/a0ed450d-4bdf-44be-bb30-55c5c1c77654)
+- **Stack:** Java, Spring Boot, Maven, HTML, CSS and JavaScript
+- **Explore:** [Source](https://github.com/Shlok912/food-waste-java)
 
-## Connect
+---
 
-[LinkedIn](https://www.linkedin.com/in/shlok-patidar-181bba405/) · Open to student collaborations, hackathons and web development internships.
+## Skills and learning
+
+| Area | Tools and topics |
+| :--- | :--- |
+| Programming | C, JavaScript, introductory C++ |
+| Web development | HTML, CSS, Node.js |
+| Databases and tools | MySQL, Git, GitHub, VS Code |
+| Project exploration | Rust, Java, Python, AI-assisted development |
+| Currently improving | Data structures, responsive frontends, testing and software design |
+
+## Hackathons and growth
+
+- **GENISYS '27** — Team Vortex, Scheme Saathi (team lead).
+- **HackTheFuture** — Team Vortex, BriefReady (qualified for Round 2).
+- **AI Agent Hackathon 2026** — Cosmicraft Labs, [Certificate of Participation](https://unstop.com/certificate-preview/a0ed450d-4bdf-44be-bb30-55c5c1c77654).
+
+I'm open to student collaborations, hackathons, and web development internship opportunities.
+
+[Connect on LinkedIn](https://www.linkedin.com/in/shlok-patidar-181bba405/) · [Follow my coding practice](https://leetcode.com/u/q9fAlNOcB0/)
